@@ -4,6 +4,8 @@ This is the knowledge base for my first GitHub Repository.
 
 Learning materials for GitHub: 
 https://lab.github.com/
+GitHub Flow
+https://guides.github.com/introduction/flow/
 
 ===========================================================
 
@@ -16,4 +18,9 @@ ISSUE_TEMPLATE.md: The ISSUE_TEMPLATE.md is another file you can use to pre-popu
 ===========================================================
 
 **Markdown Language**
+
 https://guides.github.com/features/mastering-markdown/
+
+**Git Handbook**
+
+https://guides.github.com/introduction/git-handbook/
