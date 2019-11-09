@@ -27,4 +27,5 @@ https://guides.github.com/features/mastering-markdown/
 https://guides.github.com/introduction/git-handbook/
 
 **How to close your issues from Commits/PR**
+
 https://help.github.com/en/github/managing-your-work-on-github/closing-issues-using-keywords
